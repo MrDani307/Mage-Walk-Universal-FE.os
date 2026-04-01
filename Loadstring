@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MrDani307/Mage-Walk-Universal-FE.os/refs/heads/main/Code.lua"))()
