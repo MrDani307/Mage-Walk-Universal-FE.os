@@ -2,6 +2,7 @@ local Players = game:GetService("Players")
 local player = Players.LocalPlayer
 
 local function setMageAnimations(character)
+    task.wait(0.5)
     local humanoid = character:WaitForChild("Humanoid", 10)
     local animate = character:WaitForChild("Animate", 10)
 
